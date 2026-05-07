@@ -10,9 +10,10 @@ double saldoActual;
     saldoActual = Cuenta1.estado();
     System.out.println("El saldo actual es "+ saldoActual );
         operaciones(Cuenta1);
-
+System.out.println("Operaciones completadas correctamente");
     saldoActual = Cuenta1.estado();
     System.out.println("El saldo actual es "+ saldoActual );
+
     }
 
     static void operaciones(CCuenta Cuenta1) {
